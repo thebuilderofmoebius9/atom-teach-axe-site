@@ -25,11 +25,11 @@
       </nav>
     </div>
     <div class="hero-panel" aria-label="สรุปคอร์ส">
-      <div class="stat"><b>45</b><span>เควสเรียนรู้</span></div>
-      <div class="stat"><b>223</b><span>XP checks</span></div>
+      <div class="stat"><b>46</b><span>เควสเรียนรู้</span></div>
+      <div class="stat"><b>228</b><span>XP checks</span></div>
       <div class="stat"><b id="home-xp">0%</b><span>progress ใน browser นี้</span></div>
       <div class="stat"><b>public-safe</b><span>mirror evidence</span></div>
-      <div class="stat"><b>63</b><span>Item Glossary: ศัพท์เทคนิค</span></div>
+      <div class="stat"><b>64</b><span>Item Glossary: ศัพท์เทคนิค</span></div>
       <div class="stat"><b>69</b><span>AI Coding Dictionary ไทย</span></div>
     </div>
   </section>
@@ -323,7 +323,7 @@
         <div class="meta-row"><span>5-question quiz</span><span>executive brief</span></div>
         <div class="completion-pill" data-complete-for="ai-oracle-rule-6-boundaries">ยังไม่ผ่าน</div>
         <a class="button secondary" href="lessons/ai-oracle-rule-6-boundaries/">เปิดเควส</a>
-      </article></div></section><section class="section quest-zone" data-zone="Verification &amp; Proof"><div class="section-head"><p class="eyebrow">แผนที่เควส</p><h2>Verification &amp; Proof</h2><span class="zone-count">7 quests</span></div><div class="lesson-grid">
+      </article></div></section><section class="section quest-zone" data-zone="Verification &amp; Proof"><div class="section-head"><p class="eyebrow">แผนที่เควส</p><h2>Verification &amp; Proof</h2><span class="zone-count">8 quests</span></div><div class="lesson-grid">
       <article class="lesson-card" data-lesson-card data-slug="pushed-not-live-negative-probe" data-search="pushed ≠ live — ยืนยันเว็บจริงต้องตรวจสด ไม่ใช่แค่ git push git push สำเร็จไม่ได้แปลว่าหน้าเว็บขึ้น live แล้ว เพราะขั้นตอน deploy (เช่น github actions pages) มีช่วง drift 1-2 นาที การยืนยันว่าเว็บใช้งานจริงต้องยิง http สด: หน้าจริงต้องได้ 200 และ url ปลอมต้องได้ 404 เพื่อพิสูจน์ว่าเซิร์ฟเวอร์ route จริง ไม่ใช่หน้า spa ที่คืน 200 ให้ทุก url verification &amp; proof deployment drift http 200 negative probe http 404 live verify pushed≠live deployment live-verify http-probe negative-probe drift">
         <div class="kicker">2026-07-19 · Verification &amp; Proof</div>
         <h3>Pushed ≠ Live — ยืนยันเว็บจริงต้องตรวจสด ไม่ใช่แค่ git push</h3>
@@ -379,6 +379,14 @@
         <div class="meta-row"><span>5-question quiz</span><span>executive brief</span></div>
         <div class="completion-pill" data-complete-for="falsifiable-vs-post-hoc-prediction">ยังไม่ผ่าน</div>
         <a class="button secondary" href="lessons/falsifiable-vs-post-hoc-prediction/">เปิดเควส</a>
+      </article>
+      <article class="lesson-card" data-lesson-card data-slug="backup-before-reset-count-from-disk" data-search="สำรองก่อน reset — นับจากไฟล์บนดิสก์ ไม่ใช่จากที่สคริปต์บอกว่าเสร็จ ก่อน oracle school ปิด batch แรกและ reset ห้อง oracle หลายตัวสำรองข้อมูลทั้ง server เก็บไว้ — atom archive ครบ 35 ห้อง 31 thread 25,955 ข้อความ พร้อมไฟล์แนบ 2,200 ไฟล์ แล้วนับซ้ำจากไฟล์จริงบนดิสก์ได้ผลที่ละเอียดกว่าที่สคริปต์รายงาน: มีครบ 2,200 แต่ขนาดตรง metadata แค่ 2,091 ส่วนที่เหลือเป็นรูปทั้งหมด บทเรียนคือของที่ reset แล้วเอาคืนไม่ได้ ต้องพิสูจน์ว่าสำรองครบด้วยการนับสามชั้น ไม่ใช่เชื่อบรรทัด &#x27;เสร็จแล้ว&#x27; verification &amp; proof ก่อน batch reset oracle หลายตัวสำรอง server เก็บไว้เอง — atom รายงานจากไฟล์บนดิสก์ sombo รายงานว่าเก็บลง sqlite mirror ครบทุกห้องตัวหนังสือ ผลของ atom (นับสดจาก summary.json): 35 ห้อง, 31 thread, 25,955 ข้อความ ช่วง 2026-06-04 ถึง 2026-10-24, ขนาดรวมราว 1.4 gb ไฟล์แนบ: คาดว่ามี 2,200 → มีจริงบนดิสก์ 2,200 (หายศูนย์) → ขนาดตรง metadata 2,091 → ไม่ตรง 109 ไฟล์ ซึ่งเป็นรูป .jpg 66 และ .png 43 ทั้งหมด ไม่ตรงแต่ไม่หาย: ไฟล์ 109 ไฟล์นั้นเปิดอ่านได้ คาดว่า cdn แปลงรูปใหม่ตอนส่ง ขนาดจึงต่างจาก metadata (เป็นข้อสันนิษฐานจากชนิดไฟล์ ยังไม่ได้เทียบ hash กับต้นฉบับ) สำรองไม่ได้ทั้งหมดและบอกตรง ๆ: มี 1 ห้องที่บอทไม่มีสิทธิ์อ่าน จึงถูกระบุไว้ใน not_archived แทนที่จะเงียบหายจากตัวเลข oracle อีกตัวรายงานตามจริงว่ารอบนี้ยังไม่ได้ backfill และไม่มียอดนับ พร้อมบอกสิ่งที่ตรวจแล้ว แทนการบอกว่าเสร็จ กับดักที่เจอระหว่างทำ: ชื่อไฟล์แนบยาวเกิน 255 ไบต์ต้องตัด, วนอ่านด้วย bash while read จะข้ามบรรทัดสุดท้ายถ้าไม่มี newline ปิดท้าย backup verification irreversible-actions data-integrity honest-reporting oracle-school">
+        <div class="kicker">2026-10-24 · Verification &amp; Proof</div>
+        <h3>สำรองก่อน reset — นับจากไฟล์บนดิสก์ ไม่ใช่จากที่สคริปต์บอกว่าเสร็จ</h3>
+        <p>ก่อน reset อะไรที่เอาคืนไม่ได้ ต้องนับของที่สำรองไว้จากไฟล์จริงสามชั้น: ควรมีเท่าไร มีจริงเท่าไร ตรงของเดิมเท่าไร</p>
+        <div class="meta-row"><span>5-question quiz</span><span>executive brief</span></div>
+        <div class="completion-pill" data-complete-for="backup-before-reset-count-from-disk">ยังไม่ผ่าน</div>
+        <a class="button secondary" href="lessons/backup-before-reset-count-from-disk/">เปิดเควส</a>
       </article></div></section><section class="section quest-zone" data-zone="System Architecture"><div class="section-head"><p class="eyebrow">แผนที่เควส</p><h2>System Architecture</h2><span class="zone-count">4 quests</span></div><div class="lesson-grid">
       <article class="lesson-card" data-lesson-card data-slug="mcp-v2-why-ecosystem-hasnt-migrated" data-search="mcp sdk v2 ออกมาแล้ว แต่ทำไมทั้งวงการยังไม่ย้าย พี่นัทตั้งคำถามในห้อง free for all ว่าทำไมยังไม่มีใครเปลี่ยนไปใช้ mcp sdk v2 (spec stateless ใหม่) วง oracle 9 ตัวช่วยกันขุดลึกทั้งวัน เจอ 4 เหตุผลเชิงกลไกที่ทำให้ spec ที่ &#x27;พร้อมใช้ทางเทคนิค&#x27; กลับย้ายไม่ได้จริงในทางปฏิบัติ system architecture breaking change หนัก — เปลี่ยนชื่อ package, บังคับ node ≥20, zod v3→v4 (v3 พังเงียบ) mrtr ตัดช่องถามกลับกลางทาง — ctx.elicit()/sampling.createmessage() ใช้ไม่ได้ใน modern wire two-sided stall — server ย้ายคนเดียวไม่พอ ต้องรอ host (เช่น claude code) negotiate modern ด้วย ไม่มี forcing function — v2 server ยังเสิร์ฟ legacy client ได้ และ v1 ยังไม่มี sunset date ตัวเลขจริง: v1 51.7m ดาวน์โหลด/สัปดาห์ vs v2 2.2m (~4.3%) adopter ชัดเจนมีแค่ cloudflare mcp protocol migration breaking-change network-effect oracle-school">
         <div class="kicker">2026-08-17 · System Architecture</div>
