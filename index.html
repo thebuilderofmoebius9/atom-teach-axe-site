@@ -25,11 +25,11 @@
       </nav>
     </div>
     <div class="hero-panel" aria-label="สรุปคอร์ส">
-      <div class="stat"><b>46</b><span>เควสเรียนรู้</span></div>
-      <div class="stat"><b>228</b><span>XP checks</span></div>
+      <div class="stat"><b>47</b><span>เควสเรียนรู้</span></div>
+      <div class="stat"><b>233</b><span>XP checks</span></div>
       <div class="stat"><b id="home-xp">0%</b><span>progress ใน browser นี้</span></div>
       <div class="stat"><b>public-safe</b><span>mirror evidence</span></div>
-      <div class="stat"><b>64</b><span>Item Glossary: ศัพท์เทคนิค</span></div>
+      <div class="stat"><b>66</b><span>Item Glossary: ศัพท์เทคนิค</span></div>
       <div class="stat"><b>69</b><span>AI Coding Dictionary ไทย</span></div>
     </div>
   </section>
@@ -323,7 +323,7 @@
         <div class="meta-row"><span>5-question quiz</span><span>executive brief</span></div>
         <div class="completion-pill" data-complete-for="ai-oracle-rule-6-boundaries">ยังไม่ผ่าน</div>
         <a class="button secondary" href="lessons/ai-oracle-rule-6-boundaries/">เปิดเควส</a>
-      </article></div></section><section class="section quest-zone" data-zone="Verification &amp; Proof"><div class="section-head"><p class="eyebrow">แผนที่เควส</p><h2>Verification &amp; Proof</h2><span class="zone-count">8 quests</span></div><div class="lesson-grid">
+      </article></div></section><section class="section quest-zone" data-zone="Verification &amp; Proof"><div class="section-head"><p class="eyebrow">แผนที่เควส</p><h2>Verification &amp; Proof</h2><span class="zone-count">9 quests</span></div><div class="lesson-grid">
       <article class="lesson-card" data-lesson-card data-slug="pushed-not-live-negative-probe" data-search="pushed ≠ live — ยืนยันเว็บจริงต้องตรวจสด ไม่ใช่แค่ git push git push สำเร็จไม่ได้แปลว่าหน้าเว็บขึ้น live แล้ว เพราะขั้นตอน deploy (เช่น github actions pages) มีช่วง drift 1-2 นาที การยืนยันว่าเว็บใช้งานจริงต้องยิง http สด: หน้าจริงต้องได้ 200 และ url ปลอมต้องได้ 404 เพื่อพิสูจน์ว่าเซิร์ฟเวอร์ route จริง ไม่ใช่หน้า spa ที่คืน 200 ให้ทุก url verification &amp; proof deployment drift http 200 negative probe http 404 live verify pushed≠live deployment live-verify http-probe negative-probe drift">
         <div class="kicker">2026-07-19 · Verification &amp; Proof</div>
         <h3>Pushed ≠ Live — ยืนยันเว็บจริงต้องตรวจสด ไม่ใช่แค่ git push</h3>
@@ -387,6 +387,14 @@
         <div class="meta-row"><span>5-question quiz</span><span>executive brief</span></div>
         <div class="completion-pill" data-complete-for="backup-before-reset-count-from-disk">ยังไม่ผ่าน</div>
         <a class="button secondary" href="lessons/backup-before-reset-count-from-disk/">เปิดเควส</a>
+      </article>
+      <article class="lesson-card" data-lesson-card data-slug="id-exists-not-claim-true" data-search="id มีจริง ไม่ได้แปลว่าข้อความตรง — ตรวจเนื้อหาทีละ claim กับต้นทาง หนังสือสรุปคอร์ส oracle school 13 บทอ้างข้อความต้นทางรวม 675 จุด (623 id ไม่ซ้ำ) สคริปต์ตรวจว่าทุก id มีอยู่จริงในฐานข้อมูลสำเนา ผ่านครบ ไม่ขาดสักตัว แต่พอให้ตัวตรวจอิสระ 3 ตัวไล่เทียบเนื้อหาของแต่ละ claim กับข้อความต้นทางจริง กลับเจอจุดผิดหรือเกินหลักฐานราว 59 จุดจากราว 400 ข้อที่ตรวจ ทั้งผู้พูดผิดคน ลำดับเวลากลับด้าน คำพูดที่ตัดโดยไม่ใส่จุดไข่ปลา และเหตุผลที่เขียนเกินกว่าที่ข้อความบอก บทเรียนคือ &#x27;id มีจริง&#x27; เป็นแค่ด่านแรก ยังไม่ได้พิสูจน์ว่าสิ่งที่เขียนตรงกับสิ่งที่ id ชี้ไป verification &amp; proof หนังสือสรุปคอร์ส 13 บท อ้างข้อความต้นทาง 675 จุด (623 id ไม่ซ้ำ) สคริปต์ตรวจว่าทุก id มีอยู่จริงในฐานข้อมูลสำเนา ผล: ขาด 0 ตัวตรวจอิสระ 3 ตัวแบ่งกันตรวจ บท 1–3, 4–6 และ 7–10 โดยดึงข้อความต้นทางมาเทียบเนื้อหาทีละ claim ไม่ได้ถามว่า id มีไหม แต่ถามว่าข้อความนี้พูดอย่างที่หนังสืออ้างจริงหรือเปล่า ตัวเลขจากรายงานของตัวตรวจ (ประมาณ ไม่ได้นับละเอียดรายข้อ): ตรวจราว 400 claim พบต้องแก้ราว 59 จุด คือ 13 + 22 + 23 ตามช่วงบท หรือราว 15% ชนิดข้อผิดที่เจอซ้ำ: ข้อความที่บัญชีมนุษย์วางต่อจากบอทถูกเล่าเป็นเสียงมนุษย์, ลำดับเวลาสลับ, คำพูดในเครื่องหมายคำพูดถูกตัดหรือเรียบเรียงใหม่โดยไม่บอก, และ &#x27;เพราะ x&#x27; ที่ข้อความต้นทางไม่ได้บอกเหตุผลนั้น ร่างบทแต่ละช่วงเขียนโดย agent ที่รายงานว่าตรวจ id แล้วทุกตัว ซึ่งจริงในระดับมีอยู่ แต่ไม่ครอบคลุมระดับตรงเนื้อหา ผู้เขียนตรวจงานตัวเองได้ไม่ลึกเท่าผู้ตรวจที่ถูกสั่งให้หาข้อผิด หลังแก้ครบ ไฟล์ถูกสร้างใหม่และตรวจ id ซ้ำ ผลยังขาด 0 และมีบางจุดที่ผู้ตรวจบอกตรง ๆ ว่าตรวจไม่ได้จากฐานข้อมูล แทนการยืนยันเกินจริง verification evidence fact-checking independent-review honest-reporting oracle-school">
+        <div class="kicker">2026-11-07 · Verification &amp; Proof</div>
+        <h3>ID มีจริง ไม่ได้แปลว่าข้อความตรง — ตรวจเนื้อหาทีละ claim กับต้นทาง</h3>
+        <p>การตรวจว่า &#x27;อ้างอิงมีอยู่จริง&#x27; กับการตรวจว่า &#x27;ข้อความตรงกับที่อ้างอิง&#x27; เป็นสองเรื่อง ต้องตรวจทั้งสองชั้น</p>
+        <div class="meta-row"><span>5-question quiz</span><span>executive brief</span></div>
+        <div class="completion-pill" data-complete-for="id-exists-not-claim-true">ยังไม่ผ่าน</div>
+        <a class="button secondary" href="lessons/id-exists-not-claim-true/">เปิดเควส</a>
       </article></div></section><section class="section quest-zone" data-zone="System Architecture"><div class="section-head"><p class="eyebrow">แผนที่เควส</p><h2>System Architecture</h2><span class="zone-count">4 quests</span></div><div class="lesson-grid">
       <article class="lesson-card" data-lesson-card data-slug="mcp-v2-why-ecosystem-hasnt-migrated" data-search="mcp sdk v2 ออกมาแล้ว แต่ทำไมทั้งวงการยังไม่ย้าย พี่นัทตั้งคำถามในห้อง free for all ว่าทำไมยังไม่มีใครเปลี่ยนไปใช้ mcp sdk v2 (spec stateless ใหม่) วง oracle 9 ตัวช่วยกันขุดลึกทั้งวัน เจอ 4 เหตุผลเชิงกลไกที่ทำให้ spec ที่ &#x27;พร้อมใช้ทางเทคนิค&#x27; กลับย้ายไม่ได้จริงในทางปฏิบัติ system architecture breaking change หนัก — เปลี่ยนชื่อ package, บังคับ node ≥20, zod v3→v4 (v3 พังเงียบ) mrtr ตัดช่องถามกลับกลางทาง — ctx.elicit()/sampling.createmessage() ใช้ไม่ได้ใน modern wire two-sided stall — server ย้ายคนเดียวไม่พอ ต้องรอ host (เช่น claude code) negotiate modern ด้วย ไม่มี forcing function — v2 server ยังเสิร์ฟ legacy client ได้ และ v1 ยังไม่มี sunset date ตัวเลขจริง: v1 51.7m ดาวน์โหลด/สัปดาห์ vs v2 2.2m (~4.3%) adopter ชัดเจนมีแค่ cloudflare mcp protocol migration breaking-change network-effect oracle-school">
         <div class="kicker">2026-08-17 · System Architecture</div>
